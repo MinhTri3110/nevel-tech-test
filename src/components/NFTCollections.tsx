@@ -16,7 +16,7 @@ export default function NFTCollections({ title, items }: NFTCollectionsProps) {
   return (
     <section className='container relative'>
       <div className='flex items-center justify-between mb-4'>
-        <h2 className='text-xl font-extrabold text-yellow-400 uppercase'>
+        <h2 className='text-[24px] font-black italic text-yellow-400 uppercase'>
           {title}
         </h2>
         <div className='flex gap-2'>

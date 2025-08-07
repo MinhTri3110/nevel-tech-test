@@ -9,7 +9,7 @@ export default function Home() {
     <>
       <Hero />
       <IconMenu />
-      <div className='max-w-7xl mx-auto px-4 space-y-10 py-10'>
+      <div className='mx-auto px-4 space-y-20 py-20'>
         <NFTCollections title='NEW NFT COLLECTIONS' items={nftCollections} />
         <NFTSection />
       </div>

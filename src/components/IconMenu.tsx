@@ -9,8 +9,8 @@ const menuItems = [
 
 export default function IconMenu() {
   return (
-    <div className='bg-[#1F2023] px-4 py-4'>
-      <div className='flex overflow-x-auto container scrollbar-hide space-x-6 justify-between'>
+    <div className='bg-[#1F2023] px-4 py-6'>
+      <div className='flex overflow-hidden container scrollbar-hide px-2 space-x-6 justify-between'>
         {menuItems.map((item, idx) => (
           <div
             key={idx}

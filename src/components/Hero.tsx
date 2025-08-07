@@ -24,7 +24,7 @@ export default function Hero() {
         loop={true}
         autoplay={{ delay: 4000, disableOnInteraction: false }}
         pagination={{ clickable: true }}
-        className="w-full h-[180px] sm:h-[320px] lg:h-[450px]"
+        className="w-full max-h-[450px]"
       >
         {banners.map((src, index) => (
           <SwiperSlide key={index}>
